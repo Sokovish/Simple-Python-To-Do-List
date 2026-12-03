@@ -26,7 +26,7 @@ Da para:
 3. Crie um venv
    ```bash
    python -m venv .venv
-   .venv/scripts/Activate
+   source .venv/Scripts/activate
    ```
 
 4. Instale as dependencias

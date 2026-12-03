@@ -1,28 +1,40 @@
 ```markdown```
 # Simple Python To-Do List
 
-A simple command-line to-do list application built using Python. This app allows users to:
+Inicialmente uma lista por linha de comando, agora uma lista com webui em Flask (html,css) e com sistema de salvamento em .json
 
-- Add tasks to the to-do list
-- Remove tasks
-- Mark tasks as completed
-- View all tasks
+Da para:
+- Adicionar tarefas na lista
+- Tirar tarefas da lista
+- Marcar tarefas como completadas
+- Ver todas as tarefas
 
-## How to Use
+## Como usar?
 
-1. Clone the repository:
+1. Clone o repositorio:
 
    ```bash
-   git clone https://github.com/yourusername/simple-python-todo-list.git
+   git clone https://github.com/Sokovish/simple-python-todo-list.git
    ```
 
-2. Navigate to the project directory:
+2. Navegue até a pasta do projeto:
 
    ```bash
    cd simple-python-todo-list
    ```
 
-3. Run the `todo.py` script:
+3. Crie um venv
+   ```bash
+   python -m venv .venv
+   .venv/scripts/Activate
+   ```
+
+4. Instale as dependencias
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Rode o script `todo.py`:
 
    ```bash
    python todo.py
